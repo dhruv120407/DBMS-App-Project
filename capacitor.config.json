@@ -1,0 +1,16 @@
+{
+    "appId": "com.example.portal.app263325342691457",
+    "appName": "FieldShield",
+    "webDir": "www",
+    "server": {
+        "url": "https://www.jotform.com/app/263325342691457?portalMobileExport=android",
+        "cleartext": false,
+        "allowNavigation": [
+            "www.jotform.com"
+        ]
+    },
+    "includePlugins": [
+        "@capacitor/app",
+        "@capacitor/device"
+    ]
+}

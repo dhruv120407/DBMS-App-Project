@@ -1,0 +1,9 @@
+node_modules/
+*.keystore
+*.jks
+*.mobileprovision
+*.p12
+*.ipa
+*.apk
+*.aab
+.DS_Store
